@@ -1,0 +1,62 @@
+/* Reset and layout base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header stays on top */
+header {
+  background-color: #0b071f;
+  padding: 2.5rem;
+}
+
+/* Main expands to fill space */
+main {
+  flex: 1;
+  background-color: white;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Section styled as card */
+section {
+  background-color: rgb(218, 208, 208);
+  padding: 50px;
+  width: 800px;
+  max-width: 100%;
+  margin-bottom: 20px;
+  
+}
+
+/* Hero section override: full width + standout style */
+.hero {
+  width: 100%;
+  background: grey;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Footer stays on bottom */
+footer {
+  background-color: hsl(0, 89%, 4%);
+  padding: 2rem;
+}
